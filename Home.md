@@ -4,5 +4,32 @@ Cactus.net is a .net tool that allows you to writing BDD Testing Case in Excel a
 
 # Features
 * Background
+* Scenario Tag
+* Feature by sheet
+* Sheet name starts with _ will be ignored
+* Hidden sheet will be ignored
+* Data Grid
+* Comments
+
+# Gherkin Cross Reference
+* Background
+* Feature
+* Tags
+* Description
+* Rule
+* Scenario
+* Scenario Outline
+* Steps
+> Given
+> When
+> Then
+> And
+> But
+* Step Arguments
+> Doc Strings
+> Data Tables
+
+
+
 # Doc
 # Visual Studio Plug In 
