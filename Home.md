@@ -3,9 +3,10 @@ Welcome to the Cactus.net wiki!
 Cactus.net is a .net tool that allows you to writing BDD Testing Case in Excel and Convert to Cucumber, like [Reqnroll](https://github.com/reqnroll/Reqnroll), Specflow.
 
 # Features
+* Feature: one Feature per one Excel File. The Feature name is based on Excel file name ('Title' - to be done). 
 * Background
 * Scenario Tag
-* Feature by sheet
+
 * Sheet name starts with _ will be ignored
 * Hidden sheet will be ignored
 * Data Grid
