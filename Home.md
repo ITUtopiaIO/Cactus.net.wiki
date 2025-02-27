@@ -13,6 +13,7 @@ Cactus.net is a .net tool that allows you to writing BDD Testing Case in Excel a
 * Data Grid
 * Comments
 * Localisation
+* Ignore sheet name starts with _
 
 # [Gherkin](https://cucumber.io/docs/gherkin/reference) Cross Reference
 * Background
