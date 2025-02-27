@@ -30,7 +30,7 @@ Cactus.net is a .net tool that allows you to writing BDD Testing Case in Excel a
 > Doc Strings
 > Data Tables
 
-
-
+# Command Line
+# Convert Feature file to initial Excel File
 # Doc
 # Visual Studio Plug In 
