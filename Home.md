@@ -11,6 +11,7 @@ Cactus.net is a .net tool that allows you to writing BDD Testing Case in Excel a
 * Sheet name starts with _ will be ignored
 * Hidden sheet will be ignored
 * Data Grid
+The cells need to be indented by one column, ie. the first cell has to be left empty.
 * Comments
 * Localisation
 * Ignore sheet name starts with _
