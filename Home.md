@@ -10,8 +10,12 @@ Writing complex BDD testing cases in Excel with table and formula, and then conv
 
 * Sheet name starts with _ will be ignored
 * Hidden sheet will be ignored
-* Data Grid
-The cells need to be indented by one column, ie. the first cell has to be left empty.
+* Data Grid <br>
+The cells need to be indented by one column, ie. the first cell has to be left empty. <br>
+The Data Grid must have a column header row.  <br>
+Any data after one empty cell of the column header row will be ignored. <br>
+One empty row will conclude the data grid <br>
+
 * Comments
 * Localisation
 * Ignore sheet name starts with _
