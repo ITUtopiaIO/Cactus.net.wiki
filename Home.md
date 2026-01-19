@@ -25,8 +25,6 @@ _Note: SpecFlowPlus use the Excel Title instead of FileName as the Feature name.
 
 ## Localisation
 
-## Ignore sheet name starts with _
-
 # [Gherkin](https://cucumber.io/docs/gherkin/reference) Cross Reference
 * Background
 * Feature
