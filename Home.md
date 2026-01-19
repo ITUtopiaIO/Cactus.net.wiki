@@ -1,24 +1,31 @@
-Welcome to the Cactus.net wiki!
+**Welcome to the Cactus.net wiki!**
 
 Writing complex BDD testing cases in Excel with table and formula, and then convert to Cucumber, like [Reqnroll](https://github.com/reqnroll/Reqnroll), Specflow.
 
 # Features
-* Feature: one Feature per one Excel File. The Feature name is based on Excel file name. 
-  (Note: SpecFlowPlus use the Excel Title instead of FileName as the Feature name. No plan to support at this moment)
-* Background
-* Scenario Tag
+## Feature <br>
+* One Feature per one Excel File. The Feature name is based on Excel file name.  <br> <br> 
+_Note: SpecFlowPlus use the Excel Title instead of FileName as the Feature name. No plan to support at this moment_
 
+## Background
+
+## Scenario Tag
+
+## Sheet <br>
 * Sheet name starts with _ will be ignored
-* Hidden sheet will be ignored
-* Data Grid <br>
-The cells need to be indented by one column, ie. the first cell has to be left empty. <br>
-The Data Grid must have a column header row.  <br>
-Any data after one empty cell of the column header row will be ignored. <br>
-One empty row will conclude the data grid <br>
+* Hidden sheet will be ignored (to be done)
 
-* Comments
-* Localisation
-* Ignore sheet name starts with _
+## Data Grid <br>
+* The cells need to be indented by one column, ie. the first cell has to be left empty. <br>
+* The Data Grid must have a column header row.  <br>
+* Any data after one empty cell of the column header row will be totally ignored. <br>
+* One empty row will conclude the data grid <br>
+
+## Comments
+
+## Localisation
+
+## Ignore sheet name starts with _
 
 # [Gherkin](https://cucumber.io/docs/gherkin/reference) Cross Reference
 * Background
