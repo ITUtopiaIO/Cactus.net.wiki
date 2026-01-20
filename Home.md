@@ -25,6 +25,9 @@ _Note: SpecFlowPlus use the Excel Title instead of FileName as the Feature name.
 
 ## Localisation
 
+# Known Issues
+* Decimal is always been used instead of double as it seems that MiniExcel will inadvertently read formula cell as double instead of decimal.
+
 # [Gherkin](https://cucumber.io/docs/gherkin/reference) Cross Reference
 * Background
 * Feature
