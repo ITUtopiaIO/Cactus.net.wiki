@@ -1,6 +1,6 @@
 **Welcome to the Cactus.net wiki!**
 
-Writing complex BDD testing cases in Excel with table and formula, and then convert to Cucumber, like [Reqnroll](https://github.com/reqnroll/Reqnroll), Specflow.
+Writing complex BDD testing cases in Excel with table and formula, and then convert to Cucumber feature file, which can be used by [Reqnroll](https://github.com/reqnroll/Reqnroll), Specflow, etc.
 
 # Features
 ## Feature <br>
