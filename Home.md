@@ -23,6 +23,7 @@ _Note: SpecFlowPlus use the Excel Title instead of FileName as the Feature name.
 
 ## Comments #  <br>
 
+_Note: SpecFlowPlus supports inline comments after one space and starts w/ #. No plan to support at this moment_
 ## Tags @ <br>
 Tags would be treated the same as comments when doing file comparison
 
