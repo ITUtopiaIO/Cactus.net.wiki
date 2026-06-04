@@ -30,8 +30,6 @@ Tags would be treated the same as comments when doing file comparison
 ## Localisation
 
 # Known Issues
-### KI-1 Decimal over double<br> 
-Decimal is always been used instead of double as it seems that MiniExcel will inadvertently read formula cell results as double instead of decimal.
 
 ### KI-2 Read only first 100 columns 
 Otherwise MiniExcel could hang even those are blank columns. Need set it as configuration later. 
